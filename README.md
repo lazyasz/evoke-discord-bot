@@ -2,7 +2,7 @@
 
 TypeScript Discord bot prototype designed for **Evoke Esports** community operations—covering player registration (BGMI, Valorant, EA FC), role assignment, duplicate-account checks, feedback intake, tournament listings, and admin commands.
 
-> **Scope & attribution note:** Architectural prototype using an adapter interface (`IEvokeApiClient`) with a mock API implementation for safe testing without a live backend. Implementation includes assisted prototyping.
+> **Scope note:** Prototype using an adapter interface (`IEvokeApiClient`) with a mock API implementation for testing without a live backend.
 
 ## Key Artifacts
 
